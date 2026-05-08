@@ -1,0 +1,14 @@
+{
+  "status": 200,
+  "resourceType": "xhr",
+  "contentType": "application/json",
+  "method": "GET",
+  "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/license/config",
+  "requestPostData": null,
+  "snippet": "{\"proxy_enable\":false,\"plugins\":[],\"connect\":true}",
+  "fullResponse": {
+    "proxy_enable": false,
+    "plugins": [],
+    "connect": true
+  }
+}

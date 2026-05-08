@@ -1,0 +1,758 @@
+[
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/users/current",
+    "requestPostData": null,
+    "snippet": "{\"id\":\"_remoteconn0\",\"active\":true,\"factory_default\":false,\"roles\":[\"remote\"],\"privileges\":[\"unrestricted\",\"netcfg_read\",\"netcfg_write\",\"truststore_read\",\"truststore_write\",\"other_user_read\",\"other_user_write\",\"own_user_read\",\"own_user_activate\",\"other_user_passwd_change\",\"other_user_activate\",\"www_config_read\",\"www_config_write\",\"www_state_read\",\"privacy_mode_read\",\"privacy_mode_write\",\"password_policy_read\",\"password_policy_write\",\"remote_cfg_read\",\"remote_cfg_write\",\"pip_cfg_read\",\"pip_cfg_write\",\"blobstore_read\",\"blobstore_write\",\"time_cfg_read\",\"time_cfg_write\",\"format_reset\",\"application_read\",\"application_write\",\"update_read\",\"update_write\",\"pip_service\",\"dev_cfg_write\",\"dev_cfg_read\",\"dev_reboot\",\"reset\",\"backup_read\",\"backup_write\",\"rf_read\",\"rf_write\",\"rf_privacy_read\",\"rf_privacy_write\",\"rf_privacy_salt_read\",\"rf_privacy_salt_write\",\"lic_write\",\"lic_read\",\"sandbox_read\",\"sandbox_write\",\"netcfg_activate\"]}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/id",
+    "requestPostData": null,
+    "snippet": "{\n  \"name\": \"Othaim Mall Al ahsa Gate4\",\n  \"group\": \"Othaim Group\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/octet-stream",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/blob/store/SENSOR_SHOW_WIZARD",
+    "requestPostData": null,
+    "snippet": "{\"showWizard\":false}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/info",
+    "requestPostData": null,
+    "snippet": "{\n  \"hw_bom_rev\": \"E\",\n  \"hw_pcb_rev\": \"B\",\n  \"serial\": \"80:1F:12:73:C4:65\",\n  \"fw_version\": \"5.8.3-92cb10c574\",\n  \"prod_code\": \"PC2S\",\n  \"type\": \"PC2S\",\n  \"variant\": \"\",\n  \"hw_prod_rev\": \"AB\",\n  \"hw_id\": \"5\",\n  \"product_series\": \"Standard\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/fullui/assets/i18n/en.json?cacheBurst=1778066731289",
+    "requestPostData": null,
+    "snippet": "{}\n"
+  },
+  {
+    "status": 404,
+    "resourceType": "xhr",
+    "contentType": "",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/blob/store/SENSOR_LANGUAGE",
+    "requestPostData": null,
+    "snippet": ""
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/updates/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"version\": \"5.8.3-92cb10c574\",\n  \"last_update\": {\n    \"version\": \"5.8.3-92cb10c574\",\n    \"time\": \"2026-03-26T16:44:17+03:00\",\n    \"successful\": true\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"uptime_sec\": 856535,\n    \"temperatures\": {\n      \"die\": 73,\n      \"housing\": 54\n    },\n    \"config_hash\": \"8fc9250f\"\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time",
+    "requestPostData": null,
+    "snippet": "{\n  \"ntp_servers\": [\"ntp.vemcount.com\"],\n  \"ntp_enabled\": true,\n  \"ntp_server_enabled\": true,\n  \"time_zone\": \"Asia/Riyadh\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"time\": \"2026-05-06T14:25:34+03:00\",\n    \"tz_offset_sec\": 10800,\n    \"ntp_host\": \"52.58.211.223\",\n    \"ntp_host_stratum\": 5,\n    \"ntp_rms_offset\": 0.00057542201830074191,\n    \"ntp_root_delay\": 0.096074759960174561,\n    \"ntp_root_dispersion\": 0.0047058560885488987\n  },\n  \"sources\": [{\n      \"ip_addr\": \"52.58.211.223\",\n      \"name\": \"ec2-52-58-211-223.eu-central-1.compute.amazonaws.com\",\n      \"state\": \"SELECTED_SOURCE\",\n      \"n_successful\": 845,\n      \"n_failed\": 9,\n      \"sec_since_last_success\": 881\n    }],\n  \"last_downtime_sec\": 14191\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/fullui/assets/core/en.json?cacheBurst=1778066731289",
+    "requestPostData": null,
+    "snippet": "{\n  \"disabled_due_privacy_level\": \"This feature is disabled since the privacy level is configured greater 0. Set the privacy level to 0 to enable recordings.\",\n  \"disabled_due_no_multisensor\": \"Configure a multisensor to use this feature.\",\n  \"custom\": \"Custom\",\n  \"all\": \"All\",\n  \"singlesensor\": \"Singlesensor\",\n  \"multisensor\": \"Multisensor\",\n  \"sensor_name\": \"Sensor name\",\n  \"sensor_group\": \"Sensor group\",\n  \"password\": \"Password\",\n  \"type\": \"Type\",\n  \"others\": \"Others\",\n  \"height\": \"Height\",\n  \"last_status_at\": \"Last status at\",\n  \"id\": \"ID\",\n  \"list\": \"List\",\n  \"group\": \"Group\",\n  \"name\": \"Name\",\n  \"cm\": \"cm\",\n  \"m\": \"m\",\n  \"sec\": \"sec\",\n  \"mac_address\": \"MAC address\",\n  \"protocol_and_port\": \"Protocol & port\",\n  \"ip\": \"IP\",\n  \"ipv6\": \"IPv6\",\n  \"seconds_unit\": \"s\",\n  \"milliseconds_unit\": \"ms\",\n  \"sensor\": \"Sensor\",\n  \"server\": \"Server\",\n  \"search_recording_placeholder\": \"Search by name, group, ip, mac address, type or FW version\",\n  \"search_sensor_placeholder\": \"Search by name, ip or mac address\",\n  \"search_logic_placeholder\": \"Search by name or id\",\n  \"loading\": \"Loading...\",\n  \"na\": \"n/a\",\n  \"automatic\": \"Automatic\",\n  \"manual\": \"Manual\",\n  \"accept\": \"Accept\",\n  \"disabled\": \"Disabled\",\n  \"enabled\": \"Enabled\",\n  \"settings\": \"Settings\",\n  \"tools\": \"Tools\",\n  \"overview\": \"Overview\",\n  \"overwrite\": \"Overwrite\",\n  \"home\": \"Home\",\n  \"scene_configuration\": \"Scene configuration\",\n  \"sensor_overview\": \"Sensor overview\",\n  \"status\": \"Status\",\n  \"multisensor_stitcher\": \"Multisensor stitcher\",\n  \"scene_replay\": \"Scene replay\",\n  \"reset\": \"Reset\",\n  \"reboot\": \"Reboot\",\n  \"backup_restore\": \"Backup & restore\",\n  \"backup\": \"Backup\",\n  \"device_status\": \"Device status\",\n  \"device_info\": \"Device info\",\n  \"view_all_logs\": \"View all logs\",\n  \"singlesensor_status\": \"Singlesensor status\",\n  \"multisensor_status\": \"Multisensor status\",\n  \"version\": \"Version\",\n  \"sensor_status\": \"Sensor status\",\n  \"basic_settings_completed\": \"Basic settings complete\",\n  \"recordings\": \"Recordings\",\n  \"sequences\": \"Sequences\",\n  \"sequence\": \"Sequence\",\n  \"scheduler\": \"Scheduler\",\n  \"shortcut\": \"Shortcut\",\n  \"menu\": \"Menu\",\n  \"close\": \"Close\",\n  \"open\": \"Open\",\n  \"show\": \"Show\",\n  \"connected\": \"Connected\",\n  \"not-connected\": \"Not connected\",\n  \"save\": \"Save\",\n  \"continue\": \"Continue\",\n  \"retry\": \"Retry\",\n  \"refresh\": \"Refresh\",\n  \"proceed\": \"Proceed\",\n  \"cancel\": \"Cancel\",\n  \"edit_custom\": \"Edit as custom logic\",\n  \"configure_later\": \"Configure later\",\n  \"disable\": \"Disable\",\n  \"please_select\": \"Please select\",\n  \"info\": \"Info\",\n  \"general_info\": \"General info\",\n  \"singlesensor_info\": \"Singlesensor info\",\n  \"multisensor_info\": \"Multisensor info\",\n  \"delete\": \"Delete\",\n  \"edit\": \"Edit\",\n  \"connection-test\": \"Connection test\",\n  \"deletion_aborted\": \"Deletion aborted\",\n  \"are_you_sure\": \"Are you sure you want to proceed?\",\n  \"on\": \"On\",\n  \"visualize\": \"Visualize\",\n  \"active\": \"Active\",\n  \"default\": \"Default\",\n  \"selected\": \"Selected\",\n  \"select\": \"Select\",\n  \"back\": \"Back\",\n  \"ok\": \"Ok\",\n  "
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/info",
+    "requestPostData": null,
+    "snippet": "{\n  \"hw_bom_rev\": \"E\",\n  \"hw_pcb_rev\": \"B\",\n  \"serial\": \"80:1F:12:73:C4:65\",\n  \"fw_version\": \"5.8.3-92cb10c574\",\n  \"prod_code\": \"PC2S\",\n  \"type\": \"PC2S\",\n  \"variant\": \"\",\n  \"hw_prod_rev\": \"AB\",\n  \"hw_id\": \"5\",\n  \"product_series\": \"Standard\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/license/features",
+    "requestPostData": null,
+    "snippet": "{\"features\":[{\"feature\":\"PIGES\",\"id\":112},{\"feature\":\"PISTE\",\"id\":113},{\"feature\":\"PIVID\",\"id\":116},{\"feature\":\"PIFMD\",\"id\":117},{\"feature\":\"PIPAB\",\"id\":1000},{\"feature\":\"PIBCL\",\"id\":114},{\"feature\":\"PIOBJ\",\"id\":1001}]}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/multisensors/status",
+    "requestPostData": null,
+    "snippet": "{\n  \"multisensors_status\": [\n    {\n      \"mac_address\": \"80:1F:12:73:C4:65\",\n      \"multisensor_id\": 1,\n      \"enabled\": false,\n      \"alignment\": false,\n      \"frames_processed\": 0,\n      \"sensors\": []\n    }\n  ]\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/multisensors/status",
+    "requestPostData": null,
+    "snippet": "{\n  \"multisensors_status\": [\n    {\n      \"mac_address\": \"80:1F:12:73:C4:65\",\n      \"multisensor_id\": 1,\n      \"enabled\": false,\n      \"alignment\": false,\n      \"frames_processed\": 0,\n      \"sensors\": []\n    }\n  ]\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/multisensors/status",
+    "requestPostData": null,
+    "snippet": "{\n  \"multisensors_status\": [\n    {\n      \"mac_address\": \"80:1F:12:73:C4:65\",\n      \"multisensor_id\": 1,\n      \"enabled\": false,\n      \"alignment\": false,\n      \"frames_processed\": 0,\n      \"sensors\": []\n    }\n  ]\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "image/svg+xml",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/fullui/assets/icons/xovis_tools.svg",
+    "requestPostData": null,
+    "snippet": "<!DOCTYPE svg PUBLIC \"-//W3C//DTD SVG 1.1//EN\" \"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd\">\n\n<!-- Uploaded to: SVG Repo, www.svgrepo.com, Transformed by: SVG Repo Mixer Tools -->\n<svg width=\"800px\" height=\"800px\" viewBox=\"0 -8 72 72\" id=\"Layer_1\" data-name=\"Layer 1\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"#2c5b72\">\n\n<g id=\"SVGRepo_bgCarrier\" stroke-width=\"0\"/>\n\n<g id=\"SVGRepo_tracerCarrier\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n\n<g id=\"SVGRepo_iconCarrier\">\n\n<defs>\n\n<style>.cls-1{fill:#2C5B72;}</style>\n\n</defs>\n\n<title>tools</title>\n\n<path class=\"cls-1\" d=\"M13.32,44.31a4.5,4.5,0,0,0,6.36,6.36L34.44,35.91l-6.36-6.36Z\"/>\n\n<polygon class=\"cls-1\" points=\"50.2 16.96 56.63 13.63 60 7.13 56.86 3.99 50.36 7.36 47.03 13.78 39.21 21.61 42.38 24.79 50.2 16.96\"/>\n\n<path class=\"cls-1\" d=\"M51.61,34,51,34a8.9,8.9,0,0,0-3.11.58L29.45,16.09A8.9,8.9,0,0,0,30,13l-.06-.6A8.9,8.9,0,0,0,17.19,4.89l6,6a3,3,0,0,1,.68,1.08A3,3,0,0,1,21,16a2.92,2.92,0,0,1-1-.21,3.15,3.15,0,0,1-1.08-.67l-6-6a8.9,8.9,0,0,0,7.49,12.78L21,22a8.9,8.9,0,0,0,3.11-.58L42.6,39.84A8.9,8.9,0,0,0,42,43l.06.6A9,9,0,0,0,51,51.94a8.72,8.72,0,0,0,3.85-.9l-6-6A3.08,3.08,0,0,1,48.21,44,3,3,0,0,1,51,40a2.92,2.92,0,0,1,1,.21,2.72,2.72,0,0,1,1.08.67l6,6A8.9,8.9,0,0,0,51.61,34Z\"/>\n\n</g>\n\n</svg>"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "image/svg+xml",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/fullui/assets/icons/xovis_scene_white.svg",
+    "requestPostData": null,
+    "snippet": "<svg height=\"24\" viewBox=\"0 0 24 24\" width=\"24\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M21.607.98l1.414 1.413L2.515 22.9 1.1 21.485 21.607.98zM13 5l-8 8V5h8z\" fill=\"#FFF\" fill-rule=\"evenodd\" />\n</svg>\n"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "image/svg+xml",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/fullui/assets/icons/xovis_settings.svg",
+    "requestPostData": null,
+    "snippet": "<svg height=\"24\" viewBox=\"0 0 24 24\" width=\"24\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M11.424 2a.501.501 0 0 0-.494.418l-.284 1.705a7.911 7.911 0 0 0-1.41.38L8.135 3.169a.5.5 0 0 0-.637-.115l-.996.576a.499.499 0 0 0-.219.607l.606 1.618c-.376.312-.723.66-1.035 1.035l-1.618-.606a.499.499 0 0 0-.607.219l-.576.996a.5.5 0 0 0 .115.637l1.336 1.101a7.911 7.911 0 0 0-.381 1.41l-1.705.284a.501.501 0 0 0-.418.494v1.152c0 .244.177.454.418.494l1.705.284c.084.486.213.957.38 1.41l-1.335 1.101a.5.5 0 0 0-.115.637l.576.996c.122.212.38.305.607.219l1.618-.606c.312.376.66.723 1.035 1.035l-.606 1.618a.5.5 0 0 0 .219.607l.996.576a.502.502 0 0 0 .637-.115l1.1-1.336c.453.168.924.297 1.411.381l.284 1.705c.04.241.249.418.494.418h1.152a.501.501 0 0 0 .494-.418l.284-1.705a7.911 7.911 0 0 0 1.41-.38l1.101 1.335a.5.5 0 0 0 .637.115l.996-.576a.499.499 0 0 0 .219-.607l-.606-1.618c.376-.312.723-.66 1.035-1.035l1.618.606a.5.5 0 0 0 .607-.219l.576-.996a.502.502 0 0 0-.115-.637l-1.336-1.1c.168-.453.297-.924.381-1.411l1.705-.284a.501.501 0 0 0 .418-.494v-1.152a.501.501 0 0 0-.418-.494l-1.705-.284a7.911 7.911 0 0 0-.38-1.41l1.335-1.101a.5.5 0 0 0 .115-.637l-.576-.996a.499.499 0 0 0-.607-.219l-1.618.606a8.092 8.092 0 0 0-1.035-1.035l.606-1.618a.5.5 0 0 0-.219-.607l-.996-.576a.502.502 0 0 0-.637.115l-1.1 1.336a7.912 7.912 0 0 0-1.411-.381l-.284-1.705A.501.501 0 0 0 12.576 2h-1.152zM11 6.09v3.084a3 3 0 0 0-1.95 3.375l-2.671 1.54A6.01 6.01 0 0 1 6 12a5.978 5.978 0 0 1 5-5.91zm2 0a5.978 5.978 0 0 1 4.62 8.002l-2.673-1.545A3 3 0 0 0 15 12a3 3 0 0 0-2-2.824V6.09zm.947 8.187l2.682 1.55A5.979 5.979 0 0 1 12 18a5.979 5.979 0 0 1-4.629-2.174l2.68-1.547A3 3 0 0 0 12 15a3 3 0 0 0 1.947-.723z\"\n    fill=\"#2C5B72\"\n    fill-rule=\"evenodd\"\n  />\n</svg>\n"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "image/svg+xml",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/fullui/assets/icons/xovis_status.svg",
+    "requestPostData": null,
+    "snippet": "<svg height=\"24\" viewBox=\"0 0 24 24\" width=\"24\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z\"\n    fill=\"#2C5B72\"\n    fill-rule=\"evenodd\"\n  />\n</svg>\n"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "image/svg+xml",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/fullui/assets/icons/xovis_scene.svg",
+    "requestPostData": null,
+    "snippet": "<svg height=\"24\" viewBox=\"0 0 24 24\" width=\"24\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M21.607.98l1.414 1.413L2.515 22.9 1.1 21.485 21.607.98zM13 5l-8 8V5h8z\" fill=\"#2C5B72\" fill-rule=\"evenodd\" />\n</svg>\n"
+  },
+  {
+    "status": 404,
+    "resourceType": "xhr",
+    "contentType": "",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/blob/store/embedded_ui_config.json",
+    "requestPostData": null,
+    "snippet": ""
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/settings/advanced",
+    "requestPostData": null,
+    "snippet": "{\n  \"raw_recording_mode\": \"default\",\n  \"tracking_version\": \"V3\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/status",
+    "requestPostData": null,
+    "snippet": "{\n  \"mac_address\": \"80:1F:12:73:C4:65\",\n  \"frames_processed\": 10316348,\n  \"gain\": 2.25,\n  \"exposure_time\": 0.00316019,\n  \"illumination\": \"SUFFICIENT\",\n  \"measured_sensor_direction\": [\n    0.0145861,\n    0.0356732,\n    -0.999257\n  ],\n  \"measured_alpha_deg\": 2.04436,\n  \"measured_beta_deg\": -0.836282,\n  \"sensor_moved\": \"NOT_MOVED\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/data/history/status",
+    "requestPostData": null,
+    "snippet": "{\n  \"storage\": {\n    \"capacity\": {\n      \"memory\": 16777216,\n      \"count_records\": 786368,\n      \"time_s\": 47182080,\n      \"time\": \"1y 181d 2h 8min 0s\",\n      \"fill_level_percent\": 3.21\n    },\n    \"stored_data\": {\n      \"time_begin\": \"2026-03-26T16:41:00.000+03:00\",\n      \"time_end\": \"2026-05-06T14:25:00.000+03:00\",\n      \"retention_time_s\": 3532140,\n      \"retention_time\": \"40d 21h 9min 0s\",\n      \"number_of_count_records\": 58869,\n      \"oldest_count_record\": {\n        \"id\": 0,\n        \"time_begin\": \"2026-03-26T16:41:00.000+03:00\",\n        \"duration_s\": 60,\n        \"data_size\": 162\n      },\n      \"newest_count_record\": {\n        \"id\": 58868,\n        \"time_begin\": \"2026-05-06T14:24:00.000+03:00\",\n        \"duration_s\": 60,\n        \"data_size\": 10\n      },\n      \"logics\": [\n        {\n          \"id\": 1002,\n          \"name\": \"Adult\",\n          \"info\": \"XLT_LINE_LATE_COUNT\",\n          \"geometries\": [\n            {\n              \"id\": 1002,\n              \"type\": \"LINE\",\n              \"name\": \"Line 3\"\n            }\n          ],\n          \"time_begin\": \"2026-04-16T09:46:00.000+03:00\",\n          \"count_records\": 29073,\n          \"retention_time_s\": 1744380,\n          \"retention_time\": \"20d 4h 33min 0s\"\n        },\n        {\n          \"id\": 1003,\n          \"name\": \"Child\",\n          \"info\": \"XLT_LINE_LATE_COUNT\",\n          \"geometries\": [\n            {\n              \"id\": 1002,\n              \"type\": \"LINE\",\n              \"name\": \"Line 3\"\n            }\n          ],\n          \"time_begin\": \"2026-04-16T09:47:00.000+03:00\",\n          \"count_records\": 29072,\n          \"retention_time_s\": 1744320,\n          \"retention_time\": \"20d 4h 32min 0s\"\n        }\n      ],\n      \"counts\": [\n        {\n          \"id\": 1002001,\n          \"name\": \"fw\",\n          \"last_stored_total_value\": 81013,\n          \"logic_id\": 1002,\n          \"reset_time\": \"2026-04-16T09:46:00.000+03:00\",\n          \"reset_offset\": 0\n        },\n        {\n          \"id\": 1002002,\n          \"name\": \"bw\",\n          \"last_stored_total_value\": 80702,\n          \"logic_id\": 1002,\n          \"reset_time\": \"2026-04-16T09:46:00.000+03:00\",\n          \"reset_offset\": 0\n        },\n        {\n          \"id\": 1003001,\n          \"name\": \"fw\",\n          \"last_stored_total_value\": 19819,\n          \"logic_id\": 1003,\n          \"reset_time\": \"2026-04-16T09:47:00.000+03:00\",\n          \"reset_offset\": 0\n        },\n        {\n          \"id\": 1003002,\n          \"name\": \"bw\",\n          \"last_stored_total_value\": 22349,\n          \"logic_id\": 1003,\n          \"reset_time\": \"2026-04-16T09:47:00.000+03:00\",\n          \"reset_offset\": 0\n        }\n      ]\n    }\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"time\": \"2026-05-06T14:25:37+03:00\",\n    \"tz_offset_sec\": 10800,\n    \"ntp_host\": \"52.58.211.223\",\n    \"ntp_host_stratum\": 5,\n    \"ntp_rms_offset\": 0.00057542201830074191,\n    \"ntp_root_delay\": 0.096074759960174561,\n    \"ntp_root_dispersion\": 0.0047087608836591244\n  },\n  \"sources\": [{\n      \"ip_addr\": \"52.58.211.223\",\n      \"name\": \"ec2-52-58-211-223.eu-central-1.compute.amazonaws.com\",\n      \"state\": \"SELECTED_SOURCE\",\n      \"n_successful\": 845,\n      \"n_failed\": 9,\n      \"sec_since_last_success\": 884\n    }],\n  \"last_downtime_sec\": 14191\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/network/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"ipv4\": {\n      \"address\": \"10.133.34.5\",\n      \"netmask\": \"255.255.255.0\",\n      \"gateway\": \"10.133.34.1\",\n      \"dns_entries\": [\"10.0.1.2\"],\n      \"dhcp_enabled\": false,\n      \"fallback_enabled\": true,\n      \"dhcp_state\": \"disabled\"\n    },\n    \"ipv6\": {\n      \"addresses\": [],\n      \"gateways\": [],\n      \"dns_entries\": []\n    },\n    \"link\": {\n      \"mac\": \"80:1F:12:73:C4:65\",\n      \"mtu\": 1500,\n      \"rx_packets\": 2247462,\n      \"rx_bytes\": 238118991,\n      \"rx_errors\": 0,\n      \"rx_dropped\": 855744,\n      \"rx_over_errors\": 0,\n      \"rx_frame_errors\": 0,\n      \"tx_packets\": 890640,\n      \"tx_bytes\": 504705697,\n      \"tx_errors\": 0\n    }\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/license/status/details",
+    "requestPostData": null,
+    "snippet": "{\"licenses\":[{\"feature\":\"PIPAB\",\"id\":1000,\"state\":\"NOT_LICENSED\",\"remaining_days\":0,\"test_license_available\":true},{\"feature\":\"PIOBJ\",\"id\":1001,\"state\":\"NOT_LICENSED\",\"remaining_days\":0,\"test_license_available\":true}]}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/network/remotes/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"remote_states\": [{\n      \"connected\": true,\n      \"last_status_time\": 1777996905,\n      \"last_status_time_ms\": 1777996905000,\n      \"last_status_string\": \"Connected\",\n      \"host\": \"xovis.vemcount.com\",\n      \"port\": 3002,\n      \"uri\": \"/sensorconnectorv2\",\n      \"use_proxy\": true,\n      \"enabled\": true,\n      \"id\": 0\n    }]\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time",
+    "requestPostData": null,
+    "snippet": "{\n  \"ntp_servers\": [\"ntp.vemcount.com\"],\n  \"ntp_enabled\": true,\n  \"ntp_server_enabled\": true,\n  \"time_zone\": \"Asia/Riyadh\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/multisensors/status",
+    "requestPostData": null,
+    "snippet": "{\n  \"multisensors_status\": [\n    {\n      \"mac_address\": \"80:1F:12:73:C4:65\",\n      \"multisensor_id\": 1,\n      \"enabled\": false,\n      \"alignment\": false,\n      \"frames_processed\": 0,\n      \"sensors\": []\n    }\n  ]\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/data/push/agents/status",
+    "requestPostData": null,
+    "snippet": "{\n  \"last_stored\": \"2026-05-06T14:24:48.435+03:00\",\n  \"agent_states\": [\n    {\n      \"id\": 1000,\n      \"type\": \"LOGICS\",\n      \"name\": \"New Logics Push Agent\",\n      \"transmit_info\": {\n        \"no_of_successful\": 943,\n        \"last_successful\": {\n          \"protocol\": \"HTTP\",\n          \"server\": \"https://data.vemcount.com/ss/xovis\",\n          \"port\": 443,\n          \"reason\": {\n            \"code\": 200,\n            \"info\": \"OK\"\n          },\n          \"time\": \"2026-05-06T14:15:00.031+03:00\",\n          \"duration_ms\": 3913,\n          \"upload\": {\n            \"size_b\": 939,\n            \"size\": \"939B\",\n            \"speed_bps\": 188,\n            \"speed\": \"188B/s\"\n          },\n          \"download\": {\n            \"size_b\": 213,\n            \"size\": \"213B\",\n            \"speed_bps\": 0,\n            \"speed\": \"0B/s\"\n          }\n        },\n        \"no_of_failed\": 278,\n        \"last_failed\": {\n          \"protocol\": \"HTTP\",\n          \"server\": \"https://data.vemcount.com/ss/xovis\",\n          \"port\": 443,\n          \"reason\": {\n            \"code\": 403,\n            \"info\": \"Forbidden, HTTP/1.1, method = POST, Content-Type: text/html; charset=utf-8\"\n          },\n          \"time\": \"2026-05-06T09:24:04.772+03:00\",\n          \"duration_ms\": 1003,\n          \"upload\": {\n            \"size_b\": 937,\n            \"size\": \"937B\",\n            \"speed_bps\": 732,\n            \"speed\": \"732B/s\"\n          },\n          \"download\": {\n            \"size_b\": 218,\n            \"size\": \"218B\",\n            \"speed_bps\": 0,\n            \"speed\": \"0B/s\"\n          }\n        },\n        \"sent_total_bytes\": 1015349,\n        \"sent_total\": \"992KB\",\n        \"sent_bytes\": 1015349,\n        \"sent\": \"992KB\",\n        \"received_total_bytes\": 230923,\n        \"received_total\": \"226KB\",\n        \"received_bytes\": 230923,\n        \"received\": \"226KB\"\n      },\n      \"package_info\": {\n        \"last_sent\": {\n          \"collect_status\": \"SUCCESS\",\n          \"package_id\": 954,\n          \"entry_begin\": 58844,\n          \"entry_end\": 58859,\n          \"timestamp_begin\": 1778065200000,\n          \"timestamp_end\": 1778066100000,\n          \"ack\": true,\n          \"index\": 58858,\n          \"timestamp_ms\": 1778066100000\n        },\n        \"no_of_sent\": 943,\n        \"last_dropped\": {\n          \"collect_status\": \"SUCCESS\",\n          \"package_id\": 903,\n          \"entry_begin\": 58079,\n          \"entry_end\": 58094,\n          \"timestamp_begin\": 1778019300000,\n          \"timestamp_end\": 1778020200000,\n          \"ack\": false,\n          \"index\": 58093,\n          \"timestamp_ms\": 1778020200000\n        },\n        \"no_of_dropped\": 12,\n        \"last_skipped\": {\n          \"collect_status\": \"UNKNOWN\",\n          \"package_id\": -1,\n          \"entry_begin\": -1,\n          \"entry_end\": -1,\n          \"timestamp_begin\": 0,\n          \"timestamp_end\": 0,\n          \"ack\": true,\n          \"index\": -1,\n          \"timestamp_ms\": 0\n        },\n        \"no_of_skipped\": 0,\n        \"last_processed\": {\n          \"collect_status\": \"SUCCESS\",\n          \"package_id\": 954,\n    "
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/settings/recalibration",
+    "requestPostData": null,
+    "snippet": "{\n  \"type\": \"RCM1\",\n  \"status\": \"Ready\",\n  \"active_type\": \"RCM1\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"uptime_sec\": 856540,\n    \"temperatures\": {\n      \"die\": 73,\n      \"housing\": 54\n    },\n    \"config_hash\": \"8fc9250f\"\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/network/remotes/xovissupport",
+    "requestPostData": null,
+    "snippet": "{\n  \"enabled\": false,\n  \"use_proxy\": true,\n  \"connected\": false\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/license/config",
+    "requestPostData": null,
+    "snippet": "{\"proxy_enable\":false,\"plugins\":[],\"connect\":true}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/privacy/mode",
+    "requestPostData": null,
+    "snippet": "{\"privacy_mode\":0}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/settings/sensor_direction",
+    "requestPostData": null,
+    "snippet": "{\n  \"measured_sensor_direction\": [\n    0.0134322,\n    0.0370463,\n    -0.999223\n  ],\n  \"measured_alpha_deg\": 2.12308,\n  \"measured_beta_deg\": -0.770161,\n  \"active_sensor_direction\": [\n    0.0156965,\n    0.0366435,\n    -0.999205\n  ],\n  \"active_alpha_deg\": 2.09999,\n  \"active_beta_deg\": -0.899982,\n  \"sensor_moved\": \"NOT_MOVED\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/network/remotes/services/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"connected\": true,\n  \"active_services\": {\n    \"license\": true,\n    \"update_service\": true,\n    \"monitor_service\": true\n  }\n}"
+  },
+  {
+    "status": 404,
+    "resourceType": "xhr",
+    "contentType": "",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/blob/store/DMS_AUTH",
+    "requestPostData": null,
+    "snippet": ""
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"time\": \"2026-05-06T14:25:38+03:00\",\n    \"tz_offset_sec\": 10800,\n    \"ntp_host\": \"52.58.211.223\",\n    \"ntp_host_stratum\": 5,\n    \"ntp_rms_offset\": 0.00057542201830074191,\n    \"ntp_root_delay\": 0.096074759960174561,\n    \"ntp_root_dispersion\": 0.004709864966571331\n  },\n  \"sources\": [{\n      \"ip_addr\": \"52.58.211.223\",\n      \"name\": \"ec2-52-58-211-223.eu-central-1.compute.amazonaws.com\",\n      \"state\": \"SELECTED_SOURCE\",\n      \"n_successful\": 845,\n      \"n_failed\": 9,\n      \"sec_since_last_success\": 885\n    }],\n  \"last_downtime_sec\": 14191\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/info",
+    "requestPostData": null,
+    "snippet": "{\n  \"hw_bom_rev\": \"E\",\n  \"hw_pcb_rev\": \"B\",\n  \"serial\": \"80:1F:12:73:C4:65\",\n  \"fw_version\": \"5.8.3-92cb10c574\",\n  \"prod_code\": \"PC2S\",\n  \"type\": \"PC2S\",\n  \"variant\": \"\",\n  \"hw_prod_rev\": \"AB\",\n  \"hw_id\": \"5\",\n  \"product_series\": \"Standard\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"uptime_sec\": 856541,\n    \"temperatures\": {\n      \"die\": 73,\n      \"housing\": 54\n    },\n    \"config_hash\": \"8fc9250f\"\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"time\": \"2026-05-06T14:25:39+03:00\",\n    \"tz_offset_sec\": 10800,\n    \"ntp_host\": \"52.58.211.223\",\n    \"ntp_host_stratum\": 5,\n    \"ntp_rms_offset\": 0.00057542201830074191,\n    \"ntp_root_delay\": 0.096074759960174561,\n    \"ntp_root_dispersion\": 0.0047110100276768208\n  },\n  \"sources\": [{\n      \"ip_addr\": \"52.58.211.223\",\n      \"name\": \"ec2-52-58-211-223.eu-central-1.compute.amazonaws.com\",\n      \"state\": \"SELECTED_SOURCE\",\n      \"n_successful\": 845,\n      \"n_failed\": 9,\n      \"sec_since_last_success\": 886\n    }],\n  \"last_downtime_sec\": 14191\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"uptime_sec\": 856542,\n    \"temperatures\": {\n      \"die\": 73,\n      \"housing\": 54\n    },\n    \"config_hash\": \"8fc9250f\"\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"time\": \"2026-05-06T14:25:40+03:00\",\n    \"tz_offset_sec\": 10800,\n    \"ntp_host\": \"52.58.211.223\",\n    \"ntp_host_stratum\": 5,\n    \"ntp_rms_offset\": 0.00057542201830074191,\n    \"ntp_root_delay\": 0.096074759960174561,\n    \"ntp_root_dispersion\": 0.0047121709212660789\n  },\n  \"sources\": [{\n      \"ip_addr\": \"52.58.211.223\",\n      \"name\": \"ec2-52-58-211-223.eu-central-1.compute.amazonaws.com\",\n      \"state\": \"SELECTED_SOURCE\",\n      \"n_successful\": 845,\n      \"n_failed\": 9,\n      \"sec_since_last_success\": 887\n    }],\n  \"last_downtime_sec\": 14191\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/status",
+    "requestPostData": null,
+    "snippet": "{\n  \"mac_address\": \"80:1F:12:73:C4:65\",\n  \"frames_processed\": 10316386,\n  \"gain\": 2.25,\n  \"exposure_time\": 0.00316019,\n  \"illumination\": \"SUFFICIENT\",\n  \"measured_sensor_direction\": [\n    0.0161455,\n    0.0384146,\n    -0.999131\n  ],\n  \"measured_alpha_deg\": 2.20153,\n  \"measured_beta_deg\": -0.925792,\n  \"sensor_moved\": \"NOT_MOVED\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"uptime_sec\": 856543,\n    \"temperatures\": {\n      \"die\": 73,\n      \"housing\": 54\n    },\n    \"config_hash\": \"8fc9250f\"\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/settings/recalibration",
+    "requestPostData": null,
+    "snippet": "{\n  \"type\": \"RCM1\",\n  \"status\": \"Ready\",\n  \"active_type\": \"RCM1\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/settings/sensor_direction",
+    "requestPostData": null,
+    "snippet": "{\n  \"measured_sensor_direction\": [\n    0.0113414,\n    0.0397086,\n    -0.999147\n  ],\n  \"measured_alpha_deg\": 2.27573,\n  \"measured_beta_deg\": -0.650342,\n  \"active_sensor_direction\": [\n    0.0156965,\n    0.0366435,\n    -0.999205\n  ],\n  \"active_alpha_deg\": 2.09999,\n  \"active_beta_deg\": -0.899982,\n  \"sensor_moved\": \"NOT_MOVED\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"time\": \"2026-05-06T14:25:41+03:00\",\n    \"tz_offset_sec\": 10800,\n    \"ntp_host\": \"52.58.211.223\",\n    \"ntp_host_stratum\": 5,\n    \"ntp_rms_offset\": 0.00057542201830074191,\n    \"ntp_root_delay\": 0.096074759960174561,\n    \"ntp_root_dispersion\": 0.0047133378684520721\n  },\n  \"sources\": [{\n      \"ip_addr\": \"52.58.211.223\",\n      \"name\": \"ec2-52-58-211-223.eu-central-1.compute.amazonaws.com\",\n      \"state\": \"SELECTED_SOURCE\",\n      \"n_successful\": 845,\n      \"n_failed\": 9,\n      \"sec_since_last_success\": 888\n    }],\n  \"last_downtime_sec\": 14191\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"uptime_sec\": 856544,\n    \"temperatures\": {\n      \"die\": 73,\n      \"housing\": 54\n    },\n    \"config_hash\": \"8fc9250f\"\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"time\": \"2026-05-06T14:25:42+03:00\",\n    \"tz_offset_sec\": 10800,\n    \"ntp_host\": \"52.58.211.223\",\n    \"ntp_host_stratum\": 5,\n    \"ntp_rms_offset\": 0.00057542201830074191,\n    \"ntp_root_delay\": 0.096074759960174561,\n    \"ntp_root_dispersion\": 0.0047144768759608269\n  },\n  \"sources\": [{\n      \"ip_addr\": \"52.58.211.223\",\n      \"name\": \"ec2-52-58-211-223.eu-central-1.compute.amazonaws.com\",\n      \"state\": \"SELECTED_SOURCE\",\n      \"n_successful\": 845,\n      \"n_failed\": 9,\n      \"sec_since_last_success\": 889\n    }],\n  \"last_downtime_sec\": 14191\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"uptime_sec\": 856545,\n    \"temperatures\": {\n      \"die\": 73,\n      \"housing\": 54\n    },\n    \"config_hash\": \"8fc9250f\"\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"time\": \"2026-05-06T14:25:43+03:00\",\n    \"tz_offset_sec\": 10800,\n    \"ntp_host\": \"52.58.211.223\",\n    \"ntp_host_stratum\": 5,\n    \"ntp_rms_offset\": 0.00057542201830074191,\n    \"ntp_root_delay\": 0.096074759960174561,\n    \"ntp_root_dispersion\": 0.00471568712964654\n  },\n  \"sources\": [{\n      \"ip_addr\": \"52.58.211.223\",\n      \"name\": \"ec2-52-58-211-223.eu-central-1.compute.amazonaws.com\",\n      \"state\": \"SELECTED_SOURCE\",\n      \"n_successful\": 845,\n      \"n_failed\": 9,\n      \"sec_since_last_success\": 890\n    }],\n  \"last_downtime_sec\": 14191\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/status",
+    "requestPostData": null,
+    "snippet": "{\n  \"mac_address\": \"80:1F:12:73:C4:65\",\n  \"frames_processed\": 10316423,\n  \"gain\": 2.25,\n  \"exposure_time\": 0.00316019,\n  \"illumination\": \"SUFFICIENT\",\n  \"measured_sensor_direction\": [\n    0.012513,\n    0.0346175,\n    -0.999322\n  ],\n  \"measured_alpha_deg\": 1.98383,\n  \"measured_beta_deg\": -0.71739,\n  \"sensor_moved\": \"NOT_MOVED\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"uptime_sec\": 856546,\n    \"temperatures\": {\n      \"die\": 73,\n      \"housing\": 54\n    },\n    \"config_hash\": \"8fc9250f\"\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/settings/recalibration",
+    "requestPostData": null,
+    "snippet": "{\n  \"type\": \"RCM1\",\n  \"status\": \"Ready\",\n  \"active_type\": \"RCM1\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/settings/sensor_direction",
+    "requestPostData": null,
+    "snippet": "{\n  \"measured_sensor_direction\": [\n    0.0150307,\n    0.0373984,\n    -0.999187\n  ],\n  \"measured_alpha_deg\": 2.14327,\n  \"measured_beta_deg\": -0.86183,\n  \"active_sensor_direction\": [\n    0.0156965,\n    0.0366435,\n    -0.999205\n  ],\n  \"active_alpha_deg\": 2.09999,\n  \"active_beta_deg\": -0.899982,\n  \"sensor_moved\": \"NOT_MOVED\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"time\": \"2026-05-06T14:25:44+03:00\",\n    \"tz_offset_sec\": 10800,\n    \"ntp_host\": \"52.58.211.223\",\n    \"ntp_host_stratum\": 5,\n    \"ntp_rms_offset\": 0.00057542201830074191,\n    \"ntp_root_delay\": 0.096074759960174561,\n    \"ntp_root_dispersion\": 0.004716792143881321\n  },\n  \"sources\": [{\n      \"ip_addr\": \"52.58.211.223\",\n      \"name\": \"ec2-52-58-211-223.eu-central-1.compute.amazonaws.com\",\n      \"state\": \"SELECTED_SOURCE\",\n      \"n_successful\": 845,\n      \"n_failed\": 9,\n      \"sec_since_last_success\": 891\n    }],\n  \"last_downtime_sec\": 14191\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"uptime_sec\": 856547,\n    \"temperatures\": {\n      \"die\": 73,\n      \"housing\": 54\n    },\n    \"config_hash\": \"8fc9250f\"\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/network/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"ipv4\": {\n      \"address\": \"10.133.34.5\",\n      \"netmask\": \"255.255.255.0\",\n      \"gateway\": \"10.133.34.1\",\n      \"dns_entries\": [\"10.0.1.2\"],\n      \"dhcp_enabled\": false,\n      \"fallback_enabled\": true,\n      \"dhcp_state\": \"disabled\"\n    },\n    \"ipv6\": {\n      \"addresses\": [],\n      \"gateways\": [],\n      \"dns_entries\": []\n    },\n    \"link\": {\n      \"mac\": \"80:1F:12:73:C4:65\",\n      \"mtu\": 1500,\n      \"rx_packets\": 2247603,\n      \"rx_bytes\": 238218815,\n      \"rx_errors\": 0,\n      \"rx_dropped\": 855752,\n      \"rx_over_errors\": 0,\n      \"rx_frame_errors\": 0,\n      \"tx_packets\": 890751,\n      \"tx_bytes\": 504754354,\n      \"tx_errors\": 0\n    }\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"time\": \"2026-05-06T14:25:45+03:00\",\n    \"tz_offset_sec\": 10800,\n    \"ntp_host\": \"52.58.211.223\",\n    \"ntp_host_stratum\": 5,\n    \"ntp_rms_offset\": 0.00057542201830074191,\n    \"ntp_root_delay\": 0.096074759960174561,\n    \"ntp_root_dispersion\": 0.004717973992228508\n  },\n  \"sources\": [{\n      \"ip_addr\": \"52.58.211.223\",\n      \"name\": \"ec2-52-58-211-223.eu-central-1.compute.amazonaws.com\",\n      \"state\": \"SELECTED_SOURCE\",\n      \"n_successful\": 845,\n      \"n_failed\": 9,\n      \"sec_since_last_success\": 892\n    }],\n  \"last_downtime_sec\": 14191\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"uptime_sec\": 856548,\n    \"temperatures\": {\n      \"die\": 73,\n      \"housing\": 54\n    },\n    \"config_hash\": \"8fc9250f\"\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"time\": \"2026-05-06T14:25:46+03:00\",\n    \"tz_offset_sec\": 10800,\n    \"ntp_host\": \"52.58.211.223\",\n    \"ntp_host_stratum\": 5,\n    \"ntp_rms_offset\": 0.00057542201830074191,\n    \"ntp_root_delay\": 0.096074759960174561,\n    \"ntp_root_dispersion\": 0.0047190971672534943\n  },\n  \"sources\": [{\n      \"ip_addr\": \"52.58.211.223\",\n      \"name\": \"ec2-52-58-211-223.eu-central-1.compute.amazonaws.com\",\n      \"state\": \"SELECTED_SOURCE\",\n      \"n_successful\": 845,\n      \"n_failed\": 9,\n      \"sec_since_last_success\": 893\n    }],\n  \"last_downtime_sec\": 14191\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/status",
+    "requestPostData": null,
+    "snippet": "{\n  \"mac_address\": \"80:1F:12:73:C4:65\",\n  \"frames_processed\": 10316461,\n  \"gain\": 2.25,\n  \"exposure_time\": 0.00316019,\n  \"illumination\": \"SUFFICIENT\",\n  \"measured_sensor_direction\": [\n    0.013711,\n    0.0359084,\n    -0.999261\n  ],\n  \"measured_alpha_deg\": 2.05784,\n  \"measured_beta_deg\": -0.786115,\n  \"sensor_moved\": \"NOT_MOVED\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"uptime_sec\": 856549,\n    \"temperatures\": {\n      \"die\": 73,\n      \"housing\": 54\n    },\n    \"config_hash\": \"8fc9250f\"\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/settings/recalibration",
+    "requestPostData": null,
+    "snippet": "{\n  \"type\": \"RCM1\",\n  \"status\": \"Ready\",\n  \"active_type\": \"RCM1\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/network/remotes/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"remote_states\": [{\n      \"connected\": true,\n      \"last_status_time\": 1777996905,\n      \"last_status_time_ms\": 1777996905000,\n      \"last_status_string\": \"Connected\",\n      \"host\": \"xovis.vemcount.com\",\n      \"port\": 3002,\n      \"uri\": \"/sensorconnectorv2\",\n      \"use_proxy\": true,\n      \"enabled\": true,\n      \"id\": 0\n    }]\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"time\": \"2026-05-06T14:25:47+03:00\",\n    \"tz_offset_sec\": 10800,\n    \"ntp_host\": \"52.58.211.223\",\n    \"ntp_host_stratum\": 5,\n    \"ntp_rms_offset\": 0.00057542201830074191,\n    \"ntp_root_delay\": 0.096074759960174561,\n    \"ntp_root_dispersion\": 0.0047202790156006813\n  },\n  \"sources\": [{\n      \"ip_addr\": \"52.58.211.223\",\n      \"name\": \"ec2-52-58-211-223.eu-central-1.compute.amazonaws.com\",\n      \"state\": \"SELECTED_SOURCE\",\n      \"n_successful\": 845,\n      \"n_failed\": 9,\n      \"sec_since_last_success\": 894\n    }],\n  \"last_downtime_sec\": 14191\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/settings/sensor_direction",
+    "requestPostData": null,
+    "snippet": "{\n  \"measured_sensor_direction\": [\n    0.0158761,\n    0.0373265,\n    -0.999177\n  ],\n  \"measured_alpha_deg\": 2.13915,\n  \"measured_beta_deg\": -0.910308,\n  \"active_sensor_direction\": [\n    0.0156965,\n    0.0366435,\n    -0.999205\n  ],\n  \"active_alpha_deg\": 2.09999,\n  \"active_beta_deg\": -0.899982,\n  \"sensor_moved\": \"NOT_MOVED\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/network/remotes/xovissupport",
+    "requestPostData": null,
+    "snippet": "{\n  \"enabled\": false,\n  \"use_proxy\": true,\n  \"connected\": false\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"uptime_sec\": 856550,\n    \"temperatures\": {\n      \"die\": 73,\n      \"housing\": 54\n    },\n    \"config_hash\": \"8fc9250f\"\n  }\n}"
+  },
+  {
+    "status": 404,
+    "resourceType": "xhr",
+    "contentType": "",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/blob/store/DMS_AUTH",
+    "requestPostData": null,
+    "snippet": ""
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"time\": \"2026-05-06T14:25:48+03:00\",\n    \"tz_offset_sec\": 10800,\n    \"ntp_host\": \"52.58.211.223\",\n    \"ntp_host_stratum\": 5,\n    \"ntp_rms_offset\": 0.00057542201830074191,\n    \"ntp_root_delay\": 0.096074759960174561,\n    \"ntp_root_dispersion\": 0.0047214408405125141\n  },\n  \"sources\": [{\n      \"ip_addr\": \"52.58.211.223\",\n      \"name\": \"ec2-52-58-211-223.eu-central-1.compute.amazonaws.com\",\n      \"state\": \"SELECTED_SOURCE\",\n      \"n_successful\": 845,\n      \"n_failed\": 9,\n      \"sec_since_last_success\": 895\n    }],\n  \"last_downtime_sec\": 14191\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/multisensors/status",
+    "requestPostData": null,
+    "snippet": "{\n  \"multisensors_status\": [\n    {\n      \"mac_address\": \"80:1F:12:73:C4:65\",\n      \"multisensor_id\": 1,\n      \"enabled\": false,\n      \"alignment\": false,\n      \"frames_processed\": 0,\n      \"sensors\": []\n    }\n  ]\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"uptime_sec\": 856551,\n    \"temperatures\": {\n      \"die\": 73,\n      \"housing\": 54\n    },\n    \"config_hash\": \"8fc9250f\"\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"time\": \"2026-05-06T14:25:49+03:00\",\n    \"tz_offset_sec\": 10800,\n    \"ntp_host\": \"52.58.211.223\",\n    \"ntp_host_stratum\": 5,\n    \"ntp_rms_offset\": 0.00057542201830074191,\n    \"ntp_root_delay\": 0.096074759960174561,\n    \"ntp_root_dispersion\": 0.0047225910238921642\n  },\n  \"sources\": [{\n      \"ip_addr\": \"52.58.211.223\",\n      \"name\": \"ec2-52-58-211-223.eu-central-1.compute.amazonaws.com\",\n      \"state\": \"SELECTED_SOURCE\",\n      \"n_successful\": 845,\n      \"n_failed\": 9,\n      \"sec_since_last_success\": 896\n    }],\n  \"last_downtime_sec\": 14191\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/device/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"uptime_sec\": 856552,\n    \"temperatures\": {\n      \"die\": 73,\n      \"housing\": 54\n    },\n    \"config_hash\": \"8fc9250f\"\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/status",
+    "requestPostData": null,
+    "snippet": "{\n  \"mac_address\": \"80:1F:12:73:C4:65\",\n  \"frames_processed\": 10316499,\n  \"gain\": 2.25,\n  \"exposure_time\": 0.00316019,\n  \"illumination\": \"SUFFICIENT\",\n  \"measured_sensor_direction\": [\n    0.0109392,\n    0.0376474,\n    -0.999231\n  ],\n  \"measured_alpha_deg\": 2.15755,\n  \"measured_beta_deg\": -0.627227,\n  \"sensor_moved\": \"NOT_MOVED\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/settings/recalibration",
+    "requestPostData": null,
+    "snippet": "{\n  \"type\": \"RCM1\",\n  \"status\": \"Ready\",\n  \"active_type\": \"RCM1\"\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/time/state",
+    "requestPostData": null,
+    "snippet": "{\n  \"state\": \"OK\",\n  \"details\": {\n    \"time\": \"2026-05-06T14:25:50+03:00\",\n    \"tz_offset_sec\": 10800,\n    \"ntp_host\": \"52.58.211.223\",\n    \"ntp_host_stratum\": 5,\n    \"ntp_rms_offset\": 0.00057542201830074191,\n    \"ntp_root_delay\": 0.096074759960174561,\n    \"ntp_root_dispersion\": 0.0047237691469490528\n  },\n  \"sources\": [{\n      \"ip_addr\": \"52.58.211.223\",\n      \"name\": \"ec2-52-58-211-223.eu-central-1.compute.amazonaws.com\",\n      \"state\": \"SELECTED_SOURCE\",\n      \"n_successful\": 845,\n      \"n_failed\": 9,\n      \"sec_since_last_success\": 897\n    }],\n  \"last_downtime_sec\": 14191\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/data/history/status",
+    "requestPostData": null,
+    "snippet": "{\n  \"storage\": {\n    \"capacity\": {\n      \"memory\": 16777216,\n      \"count_records\": 786368,\n      \"time_s\": 47182080,\n      \"time\": \"1y 181d 2h 8min 0s\",\n      \"fill_level_percent\": 3.21\n    },\n    \"stored_data\": {\n      \"time_begin\": \"2026-03-26T16:41:00.000+03:00\",\n      \"time_end\": \"2026-05-06T14:25:00.000+03:00\",\n      \"retention_time_s\": 3532140,\n      \"retention_time\": \"40d 21h 9min 0s\",\n      \"number_of_count_records\": 58869,\n      \"oldest_count_record\": {\n        \"id\": 0,\n        \"time_begin\": \"2026-03-26T16:41:00.000+03:00\",\n        \"duration_s\": 60,\n        \"data_size\": 162\n      },\n      \"newest_count_record\": {\n        \"id\": 58868,\n        \"time_begin\": \"2026-05-06T14:24:00.000+03:00\",\n        \"duration_s\": 60,\n        \"data_size\": 10\n      },\n      \"logics\": [\n        {\n          \"id\": 1002,\n          \"name\": \"Adult\",\n          \"info\": \"XLT_LINE_LATE_COUNT\",\n          \"geometries\": [\n            {\n              \"id\": 1002,\n              \"type\": \"LINE\",\n              \"name\": \"Line 3\"\n            }\n          ],\n          \"time_begin\": \"2026-04-16T09:46:00.000+03:00\",\n          \"count_records\": 29073,\n          \"retention_time_s\": 1744380,\n          \"retention_time\": \"20d 4h 33min 0s\"\n        },\n        {\n          \"id\": 1003,\n          \"name\": \"Child\",\n          \"info\": \"XLT_LINE_LATE_COUNT\",\n          \"geometries\": [\n            {\n              \"id\": 1002,\n              \"type\": \"LINE\",\n              \"name\": \"Line 3\"\n            }\n          ],\n          \"time_begin\": \"2026-04-16T09:47:00.000+03:00\",\n          \"count_records\": 29072,\n          \"retention_time_s\": 1744320,\n          \"retention_time\": \"20d 4h 32min 0s\"\n        }\n      ],\n      \"counts\": [\n        {\n          \"id\": 1002001,\n          \"name\": \"fw\",\n          \"last_stored_total_value\": 81013,\n          \"logic_id\": 1002,\n          \"reset_time\": \"2026-04-16T09:46:00.000+03:00\",\n          \"reset_offset\": 0\n        },\n        {\n          \"id\": 1002002,\n          \"name\": \"bw\",\n          \"last_stored_total_value\": 80702,\n          \"logic_id\": 1002,\n          \"reset_time\": \"2026-04-16T09:46:00.000+03:00\",\n          \"reset_offset\": 0\n        },\n        {\n          \"id\": 1003001,\n          \"name\": \"fw\",\n          \"last_stored_total_value\": 19819,\n          \"logic_id\": 1003,\n          \"reset_time\": \"2026-04-16T09:47:00.000+03:00\",\n          \"reset_offset\": 0\n        },\n        {\n          \"id\": 1003002,\n          \"name\": \"bw\",\n          \"last_stored_total_value\": 22349,\n          \"logic_id\": 1003,\n          \"reset_time\": \"2026-04-16T09:47:00.000+03:00\",\n          \"reset_offset\": 0\n        }\n      ]\n    }\n  }\n}"
+  },
+  {
+    "status": 200,
+    "resourceType": "xhr",
+    "contentType": "application/json",
+    "method": "GET",
+    "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/singlesensor/settings/sensor_direction",
+    "requestPostData": null,
+    "snippet": "{\n  \"measured_sensor_direction\": [\n    0.0142385,\n    0.038741,\n    -0.999148\n  ],\n  \"measured_alpha_deg\": 2.22025,\n  \"measured_beta_deg\": -0.816449,\n  \"active_sensor_direction\": [\n    0.0156965,\n    0.0366435,\n    -0.999205\n  ],\n  \"active_alpha_deg\": 2.09999,\n  \"active_beta_deg\": -0.899982,\n  \"sensor_moved\": \"NOT_MOVED\"\n}"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "status": 200,
+  "resourceType": "xhr",
+  "contentType": "application/json",
+  "method": "GET",
+  "url": "https://vemcount.app/xovis/sensors/80%3A1f%3A12%3A73%3Ac4%3A65/api/v5/network/remotes/services/state",
+  "requestPostData": null,
+  "snippet": "{\n  \"connected\": true,\n  \"active_services\": {\n    \"license\": true,\n    \"update_service\": true,\n    \"monitor_service\": true\n  }\n}",
+  "fullResponse": {
+    "connected": true,
+    "active_services": {
+      "license": true,
+      "update_service": true,
+      "monitor_service": true
+    }
+  }
+}

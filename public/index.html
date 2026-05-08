@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vemcount License Monitor</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Vemcount Monitoring</p>
+        <h1>License Dashboard</h1>
+        <p class="subtitle">People attributes license status across all configured sensors.</p>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="runButton" class="primary-button">Run check now</button>
+        <button id="refreshButton" class="secondary-button">Refresh</button>
+      </div>
+    </header>
+
+    <section class="status-grid">
+      <article class="status-card danger" data-filter-card="expired">
+        <div class="status-icon">●</div>
+        <div>
+          <span>Expired / Not licensed</span>
+          <strong id="expiredCount">0</strong>
+        </div>
+      </article>
+
+      <article class="status-card warning" data-filter-card="expiring">
+        <div class="status-icon">●</div>
+        <div>
+          <span>Expiring ≤ 30 days</span>
+          <strong id="expiringCount">0</strong>
+        </div>
+      </article>
+
+      <article class="status-card success" data-filter-card="healthy">
+        <div class="status-icon">●</div>
+        <div>
+          <span>Healthy</span>
+          <strong id="healthyCount">0</strong>
+        </div>
+      </article>
+
+      <article class="status-card neutral" data-filter-card="all">
+        <div class="status-icon">●</div>
+        <div>
+          <span>Total sensors</span>
+          <strong id="totalCount">0</strong>
+        </div>
+      </article>
+    </section>
+
+    <section class="summary-grid">
+      <article class="mini-card">
+        <span>Selected Group</span>
+        <strong id="summaryGroup">All Groups</strong>
+      </article>
+
+      <article class="mini-card">
+        <span>Online sensors</span>
+        <strong id="onlineCount">0</strong>
+      </article>
+
+      <article class="mini-card">
+        <span>Offline sensors</span>
+        <strong id="offlineCount">0</strong>
+      </article>
+
+      <article class="mini-card">
+        <span>Last check</span>
+        <strong id="lastRunMini">Never</strong>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="section-header">
+        <div>
+          <h2>MAC address list</h2>
+          <p>Paste MAC addresses below. Click Save MAC list or Run check now.</p>
+        </div>
+      </div>
+
+      <textarea id="macInput" placeholder="Paste MAC addresses here, one per line"></textarea>
+
+      <div class="actions">
+        <button id="saveMacsButton" class="secondary-button">Save MAC list</button>
+        <button id="downloadCsvButton" class="secondary-button">Export current filtered report</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-header table-tools">
+        <div>
+          <h2>Sensor results</h2>
+          <p id="tableSummary">No results yet.</p>
+        </div>
+
+        <div class="controls">
+          <select id="groupFilter">
+            <option value="all">All Groups</option>
+          </select>
+
+          <input id="filterInput" placeholder="Search MAC, sensor name, group, status..." />
+        </div>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-filter="attention">Needs attention</button>
+        <button class="tab" data-filter="all">All</button>
+        <button class="tab" data-filter="expired">Expired</button>
+        <button class="tab" data-filter="expiring">Expiring</button>
+        <button class="tab" data-filter="healthy">Healthy</button>
+        <button class="tab" data-filter="unknown">Unknown</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Group</th>
+              <th>Sensor Name</th>
+              <th>MAC</th>
+              <th>Online</th>
+              <th>Status</th>
+              <th>People attributes</th>
+              <th>Days left</th>
+              <th>Source</th>
+              <th>Checked at</th>
+              <th>Error</th>
+            </tr>
+          </thead>
+
+          <tbody id="resultsBody">
+            <tr>
+              <td colspan="10" class="empty">No data yet.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
